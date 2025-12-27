@@ -1,9 +1,9 @@
 [motors.pdf](https://github.com/user-attachments/files/24355159/motors.pdf)
-Motors in FTC (DC Motors 101)
-What Is a Motor?
+# **Motors in FTC (DC Motors 101)**
+## What Is a Motor?
 A motor turns electrical energy into motion. In FTC, motors are used to drive wheels, lift arms, spin intakes, and move mechanisms.
 
-DC vs AC Motors (Important but Simple)
+## DC vs AC Motors 
 DC Motors (Used in FTC)
 DC = Direct Current
 
@@ -22,13 +22,9 @@ AC Motors (Not Used in FTC)
 AC = Alternating Current
 
 
-Powered by wall outlets
-
-
-Used in household appliances
-
-
-Not allowed or supported in FTC robots
+* Powered by wall outlets
+* Used in household appliances
+* Not allowed or supported in FTC robots
 
 
 Summary:
@@ -40,18 +36,10 @@ Most common FTC motor type
 
 
 Used for:
-
-
-Drivetrains
-
-
-Arms
-
-
-Slides
-
-
-Turrets
+* Drivetrains
+* Arms
+* Slides
+* Turrets
 
 
 Servo / CRServo (Not DC Motors)
@@ -78,7 +66,7 @@ Example motor name:
 
 The name in code must match exactly.
 
-Declaring a DC Motor in Code
+## Declaring a DC Motor in Code
 `DcMotor motor;`
 
 
@@ -88,7 +76,7 @@ Declaring a DC Motor in Code
 
 This tells the program which physical motor you want to control.
 
-Setting Motor Direction
+## Setting Motor Direction
 `Motors may spin backward depending on mounting.`
 `'motor.setDirection(DcMotor.Direction.FORWARD);`
 `// or`
@@ -96,13 +84,13 @@ Setting Motor Direction
 
 Use this instead of flipping joystick values.
 
-Setting Motor Power
+## Setting Motor Power
 `'Motor power ranges from -1.0 to 1.0.`
 `motor.setPower(0.5);   // forward`
 `motor.setPower(-0.5);  // reverse`
 `motor.setPower(0.0);   // stop'`
 
-Using Gamepad to Control a Motor
+## Using Gamepad to Control a Motor
 `while (opModeIsActive()) {`
     `motor.setPower(gamepad1.left_stick_y);`
 `}`
@@ -111,7 +99,7 @@ Note: Joysticks are inverted by default.
 `motor.setPower(-gamepad1.left_stick_y);`
 
 
-Zero Power Behavior
+## Zero Power Behavior
 Controls what the motor does when power = 0.
 'motor.setZeroPowerBehavior(DcMotor.ZeroPowerBehavior.BRAKE);'
 
@@ -124,23 +112,23 @@ FLOAT: coasts to a stop
 
 Use BRAKE for arms and slides.
 
-Encoders (Built Into DC Motors)
+## Encoders (Built Into DC Motors)
 Encoders measure how far and how fast a motor turns.
 Reset Encoder
 `motor.setMode(DcMotor.RunMode.STOP_AND_RESET_ENCODER);`
 
-Use Encoder Feedback
+## Use Encoder Feedback
 `motor.setMode(DcMotor.RunMode.RUN_USING_ENCODER);
 `
 
-Moving to a Position (Basic Encoder Use)
+## Moving to a Position (Basic Encoder Use)
 `motor.setTargetPosition(1000);
 motor.setMode(DcMotor.RunMode.RUN_TO_POSITION);
 motor.setPower(0.5);`
 
 The motor will stop when it reaches the target.
 
-Common Motor Mistakes
+## Common Motor Mistakes
 Motor name in code does not match configuration
 
 
@@ -157,7 +145,7 @@ Forgetting to reset encoders
 
 
 
-Quick Motor Checklist
+## Quick Motor Checklist
 Motor configured and named correctly
 
 
@@ -174,7 +162,7 @@ Power capped to protect hardware
 
 
 
-When to Use DC Motors
+## When to Use DC Motors
 Use DC motors for:
 Continuous rotation
 

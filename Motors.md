@@ -80,7 +80,7 @@ This tells the program which physical motor you want to control.
 `Motors may spin backward depending on mounting.`
 `'motor.setDirection(DcMotor.Direction.FORWARD);`
 `// or`
-`motor.setDirection(DcMotor.Direction.REVERSE);'`
+`motor.setDirection(DcMotor.Direction.REVERSE);`
 
 Use this instead of flipping joystick values.
 

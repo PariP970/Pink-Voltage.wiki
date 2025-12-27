@@ -1,4 +1,4 @@
-# # Sensors in FTC
+# Sensors in FTC
 What Is a Sensor?
 A sensor lets your robot measure the world. Sensors provide data that your code can react to, instead of guessing.
 

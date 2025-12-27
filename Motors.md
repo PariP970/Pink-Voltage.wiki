@@ -67,41 +67,52 @@ Example motor name:
 The name in code must match exactly.
 
 ## Declaring a DC Motor in Code
-`DcMotor motor;`
+```java 
+DcMotor motor;
 
 
-`@Override`
-`public void runOpMode() {
-    motor = hardwareMap.get(DcMotor.class, "motorName");}`
-
+@Override
+public void runOpMode() {
+    motor = hardwareMap.get(DcMotor.class, "motorName");}
+```
 This tells the program which physical motor you want to control.
 
 ## Setting Motor Direction
-`Motors may spin backward depending on mounting.`
-`'motor.setDirection(DcMotor.Direction.FORWARD);`
-`// or`
-`motor.setDirection(DcMotor.Direction.REVERSE);`
+Motors may spin backward depending on mounting.
+```java
+motor.setDirection(DcMotor.Direction.FORWARD);
+// or
+motor.setDirection(DcMotor.Direction.REVERSE);
+```
 
 Use this instead of flipping joystick values.
 
 ## Setting Motor Power
-`'Motor power ranges from -1.0 to 1.0.`
-`motor.setPower(0.5);   // forward`
-`motor.setPower(-0.5);  // reverse`
-`motor.setPower(0.0);   // stop'`
+``` java
+Motor power ranges from -1.0 to 1.0.
+motor.setPower(0.5);   // forward
+motor.setPower(-0.5);  // reverse
+motor.setPower(0.0);   // stop
+```
 
 ## Using Gamepad to Control a Motor
-`while (opModeIsActive()) {`
-    `motor.setPower(gamepad1.left_stick_y);`
-`}`
+```java
+while (opModeIsActive()) {
+    motor.setPower(gamepad1.left_stick_y);
+}
+```
 
 Note: Joysticks are inverted by default.
-`motor.setPower(-gamepad1.left_stick_y);`
+```java
+motor.setPower(-gamepad1.left_stick_y);
+```
 
 
 ## Zero Power Behavior
 Controls what the motor does when power = 0.
-'motor.setZeroPowerBehavior(DcMotor.ZeroPowerBehavior.BRAKE);'
+```java
+motor.setZeroPowerBehavior(DcMotor.ZeroPowerBehavior.BRAKE);
+```
 
 Options:
 BRAKE: stops immediately
@@ -115,16 +126,22 @@ Use BRAKE for arms and slides.
 ## Encoders (Built Into DC Motors)
 Encoders measure how far and how fast a motor turns.
 Reset Encoder
-`motor.setMode(DcMotor.RunMode.STOP_AND_RESET_ENCODER);`
+```java
+motor.setMode(DcMotor.RunMode.STOP_AND_RESET_ENCODER);`
+```
 
 ## Use Encoder Feedback
-`motor.setMode(DcMotor.RunMode.RUN_USING_ENCODER);
-`
+```java
+motor.setMode(DcMotor.RunMode.RUN_USING_ENCODER);
+```
+
 
 ## Moving to a Position (Basic Encoder Use)
-`motor.setTargetPosition(1000);
+```java
+motor.setTargetPosition(1000);
 motor.setMode(DcMotor.RunMode.RUN_TO_POSITION);
-motor.setPower(0.5);`
+motor.setPower(0.5);
+```
 
 The motor will stop when it reaches the target.
 
